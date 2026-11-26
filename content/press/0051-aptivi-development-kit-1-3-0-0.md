@@ -20,6 +20,6 @@ Here are some of the changes made:
 
 We recommend that you use the PIP method if possible, as updates are propagated the instant we release a new version. You can do that using the `pipx install --upgrade aptivi-adt` command.
 
-If you're using Ubuntu, you can update the package database using `sudo apt update`, then upgrade ADT with `sudo apt install adt`. In Arch Linux systems, you can use your favorite AUR helper, such as Yay, to install ADT. An example to do this using Yay is `yay -Sy aptivi-adt` or `Yay -Sy aptivi-adt-git`.
+If you're using Ubuntu, you can update the package database using `sudo apt update`, then upgrade ADT with `sudo apt install adt`. In Arch Linux systems, you can use your favorite AUR helper, such as Yay, to install ADT. An example to do this using Yay is `yay -Sy aptivi-adt` or `yay -Sy aptivi-adt-git`.
 
 If you wish to include ADT as a build dependency for your PPA, add `adt (>= 1.3.0.0)` to the `Build-Depends` line in your `debian/control` file. Afterwards, go to your PPA, click on **Edit PPA Dependencies**, and add `ppa:eofla/adt` as the dependency.
