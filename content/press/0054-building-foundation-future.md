@@ -1,6 +1,6 @@
 +++
 date = '2026-12-24T12:11:58-03:00'
-title = 'Building Foundations for Our Projects' Future'
+title = "Building Foundations for Our Projects' Future"
 +++
 
 Since the major rebrand of the Aptivi brand that we were working on for three months, including the new visual identity to give it a bolder appearance, complete with vibrant colors that we've carefully selected, we built the initial set of foundations for the future of our projects during the remainder of this year, starting from the following three pillars:

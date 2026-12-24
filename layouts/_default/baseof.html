@@ -21,7 +21,7 @@
                     {{- partial "about.html" . -}}
                 </div>
                 <div class="aside__content">
-                    {{ if or (.Params.author) (.Params.date) }}
+                    {{ if or (.Params.author) (.Date) }}
                         <p>
                             {{ if .Params.author }}By {{ .Params.author }}{{ if .Date }}, {{ end }}{{ end }}
                             {{ if .Date }}{{ .Date.Format "2006-01-02" }}{{ end }}
